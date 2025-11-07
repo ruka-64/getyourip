@@ -8,4 +8,7 @@ app.get('/', (c) => {
   return c.text(i.remote.address ?? 'unknown ip');
 });
 
-export default app;
+export default {
+  port: process.env.PORT ?? 3000,
+  fetch: app.fetch,
+};

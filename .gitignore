@@ -2,3 +2,5 @@
 node_modules/
 # builded files
 dist/
+# env
+.env
